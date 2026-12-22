@@ -219,6 +219,38 @@
     {
       "source": "/academy/:path*",
       "destination": "https://karinakatch-areademembros.vercel.app/academy/:path*"
+    },
+    {
+      "source": "/foco/assets/:path*",
+      "destination": "https://projetofocus.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/foco/img/:path*",
+      "destination": "https://projetofocus.vercel.app/img/:path*"
+    },
+    {
+      "source": "/foco/icon-192.png",
+      "destination": "https://projetofocus.vercel.app/icon-192.png"
+    },
+    {
+      "source": "/foco/icon-512.png",
+      "destination": "https://projetofocus.vercel.app/icon-512.png"
+    },
+    {
+      "source": "/foco/manifest.webmanifest",
+      "destination": "https://projetofocus.vercel.app/manifest.webmanifest"
+    },
+    {
+      "source": "/foco/sw.js",
+      "destination": "https://projetofocus.vercel.app/sw.js"
+    },
+    {
+      "source": "/foco",
+      "destination": "https://projetofocus.vercel.app/foco/"
+    },
+    {
+      "source": "/foco/:path*",
+      "destination": "https://projetofocus.vercel.app/foco/:path*"
     }
   ]
 }
