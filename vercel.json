@@ -95,6 +95,22 @@
     {
       "source": "/scriptwhatsapp/:path*",
       "destination": "https://sistemadeconversao.vercel.app/scriptwhatsapp/:path*"
+    },
+    {
+      "source": "/raiox/assets/:path*",
+      "destination": "https://raiox-do-seu-trafego.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/raiox/img/:path*",
+      "destination": "https://raiox-do-seu-trafego.vercel.app/img/:path*"
+    },
+    {
+      "source": "/raiox",
+      "destination": "https://raiox-do-seu-trafego.vercel.app/raiox/"
+    },
+    {
+      "source": "/raiox/:path*",
+      "destination": "https://raiox-do-seu-trafego.vercel.app/raiox/:path*"
     }
   ]
 }
