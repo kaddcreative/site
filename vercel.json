@@ -79,6 +79,22 @@
     {
       "source": "/eukarina/:path*",
       "destination": "https://eukarina.vercel.app/eukarina/:path*"
+    },
+    {
+      "source": "/scriptwhatsapp/assets/:path*",
+      "destination": "https://sistemadeconversao.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/scriptwhatsapp/img/:path*",
+      "destination": "https://sistemadeconversao.vercel.app/img/:path*"
+    },
+    {
+      "source": "/scriptwhatsapp",
+      "destination": "https://sistemadeconversao.vercel.app/scriptwhatsapp/"
+    },
+    {
+      "source": "/scriptwhatsapp/:path*",
+      "destination": "https://sistemadeconversao.vercel.app/scriptwhatsapp/:path*"
     }
   ]
 }
