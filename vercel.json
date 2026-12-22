@@ -162,23 +162,23 @@
     },
     {
       "source": "/calendar30days/assets/:path*",
-      "destination": "https://calendar30days.vercel.app/assets/:path*"
+      "destination": "https://calendar30days-eta.vercel.app/assets/:path*"
     },
     {
       "source": "/calendar30days/img/:path*",
-      "destination": "https://calendar30days.vercel.app/img/:path*"
+      "destination": "https://calendar30days-eta.vercel.app/img/:path*"
     },
     {
       "source": "/calendar30days/favicon.ico",
-      "destination": "https://calendar30days.vercel.app/favicon.ico"
+      "destination": "https://calendar30days-eta.vercel.app/favicon.ico"
     },
     {
       "source": "/calendar30days",
-      "destination": "https://calendar30days.vercel.app/calendar30days/"
+      "destination": "https://calendar30days-eta.vercel.app/calendar30days/"
     },
     {
       "source": "/calendar30days/:path*",
-      "destination": "https://calendar30days.vercel.app/calendar30days/:path*"
+      "destination": "https://calendar30days-eta.vercel.app/calendar30days/:path*"
     },
     {
       "source": "/reports/assets/:path*",
