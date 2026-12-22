@@ -13,6 +13,10 @@
       "destination": "https://karinakatchbio.vercel.app/bio/"
     },
     {
+      "source": "/bio/",
+      "destination": "https://karinakatchbio.vercel.app/bio/"
+    },
+    {
       "source": "/bio/:path*",
       "destination": "https://karinakatchbio.vercel.app/bio/:path*"
     },
@@ -26,6 +30,10 @@
     },
     {
       "source": "/guiaviajarbarato",
+      "destination": "https://guiaviajarbarato.vercel.app/guiaviajarbarato/"
+    },
+    {
+      "source": "/guiaviajarbarato/",
       "destination": "https://guiaviajarbarato.vercel.app/guiaviajarbarato/"
     },
     {
@@ -45,6 +53,10 @@
       "destination": "https://guia-visto-ferias-e-trabalho.vercel.app/vistoferiasetrabalho/"
     },
     {
+      "source": "/vistoferiasetrabalho/",
+      "destination": "https://guia-visto-ferias-e-trabalho.vercel.app/vistoferiasetrabalho/"
+    },
+    {
       "source": "/vistoferiasetrabalho/:path*",
       "destination": "https://guia-visto-ferias-e-trabalho.vercel.app/vistoferiasetrabalho/:path*"
     },
@@ -58,6 +70,10 @@
     },
     {
       "source": "/checklistanuncio",
+      "destination": "https://checklistanuncio.vercel.app/checklistanuncio/"
+    },
+    {
+      "source": "/checklistanuncio/",
       "destination": "https://checklistanuncio.vercel.app/checklistanuncio/"
     },
     {
@@ -77,6 +93,10 @@
       "destination": "https://eukarina.vercel.app/eukarina/"
     },
     {
+      "source": "/eukarina/",
+      "destination": "https://eukarina.vercel.app/eukarina/"
+    },
+    {
       "source": "/eukarina/:path*",
       "destination": "https://eukarina.vercel.app/eukarina/:path*"
     },
@@ -90,6 +110,10 @@
     },
     {
       "source": "/scriptwhatsapp",
+      "destination": "https://sistemadeconversao.vercel.app/scriptwhatsapp/"
+    },
+    {
+      "source": "/scriptwhatsapp/",
       "destination": "https://sistemadeconversao.vercel.app/scriptwhatsapp/"
     },
     {
@@ -109,6 +133,10 @@
       "destination": "https://raiox-do-seu-trafego.vercel.app/raiox/"
     },
     {
+      "source": "/raiox/",
+      "destination": "https://raiox-do-seu-trafego.vercel.app/raiox/"
+    },
+    {
       "source": "/raiox/:path*",
       "destination": "https://raiox-do-seu-trafego.vercel.app/raiox/:path*"
     },
@@ -122,6 +150,10 @@
     },
     {
       "source": "/calendario30dias",
+      "destination": "https://calendario30dias.vercel.app/calendario30dias/"
+    },
+    {
+      "source": "/calendario30dias/",
       "destination": "https://calendario30dias.vercel.app/calendario30dias/"
     },
     {
@@ -157,6 +189,10 @@
       "destination": "https://briefingkatch.vercel.app/briefing/"
     },
     {
+      "source": "/briefing/",
+      "destination": "https://briefingkatch.vercel.app/briefing/"
+    },
+    {
       "source": "/briefing/:path*",
       "destination": "https://briefingkatch.vercel.app/briefing/:path*"
     },
@@ -174,6 +210,10 @@
     },
     {
       "source": "/calendar30days",
+      "destination": "https://calendar30days-eta.vercel.app/calendar30days/"
+    },
+    {
+      "source": "/calendar30days/",
       "destination": "https://calendar30days-eta.vercel.app/calendar30days/"
     },
     {
@@ -197,6 +237,10 @@
       "destination": "https://kaddreports.vercel.app/reports/"
     },
     {
+      "source": "/reports/",
+      "destination": "https://kaddreports.vercel.app/reports/"
+    },
+    {
       "source": "/reports/:path*",
       "destination": "https://kaddreports.vercel.app/reports/:path*"
     },
@@ -214,6 +258,10 @@
     },
     {
       "source": "/academy",
+      "destination": "https://karinakatch-areademembros.vercel.app/academy/"
+    },
+    {
+      "source": "/academy/",
       "destination": "https://karinakatch-areademembros.vercel.app/academy/"
     },
     {
@@ -246,6 +294,10 @@
     },
     {
       "source": "/foco",
+      "destination": "https://projetofocus.vercel.app/foco/"
+    },
+    {
+      "source": "/foco/",
       "destination": "https://projetofocus.vercel.app/foco/"
     },
     {
