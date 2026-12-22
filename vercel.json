@@ -111,6 +111,22 @@
     {
       "source": "/raiox/:path*",
       "destination": "https://raiox-do-seu-trafego.vercel.app/raiox/:path*"
+    },
+    {
+      "source": "/calendario30dias/assets/:path*",
+      "destination": "https://calendario30dias.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/calendario30dias/img/:path*",
+      "destination": "https://calendario30dias.vercel.app/img/:path*"
+    },
+    {
+      "source": "/calendario30dias",
+      "destination": "https://calendario30dias.vercel.app/calendario30dias/"
+    },
+    {
+      "source": "/calendario30dias/:path*",
+      "destination": "https://calendario30dias.vercel.app/calendario30dias/:path*"
     }
   ]
 }
