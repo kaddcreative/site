@@ -127,6 +127,78 @@
     {
       "source": "/calendario30dias/:path*",
       "destination": "https://calendario30dias.vercel.app/calendario30dias/:path*"
+    },
+    {
+      "source": "/briefing/assets/:path*",
+      "destination": "https://briefingkatch.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/briefing/img/:path*",
+      "destination": "https://briefingkatch.vercel.app/img/:path*"
+    },
+    {
+      "source": "/briefing/favicon.ico",
+      "destination": "https://briefingkatch.vercel.app/favicon.ico"
+    },
+    {
+      "source": "/briefing/icon-192.png",
+      "destination": "https://briefingkatch.vercel.app/icon-192.png"
+    },
+    {
+      "source": "/briefing/icon-512.png",
+      "destination": "https://briefingkatch.vercel.app/icon-512.png"
+    },
+    {
+      "source": "/briefing/manifest.json",
+      "destination": "https://briefingkatch.vercel.app/manifest.json"
+    },
+    {
+      "source": "/briefing",
+      "destination": "https://briefingkatch.vercel.app/briefing/"
+    },
+    {
+      "source": "/briefing/:path*",
+      "destination": "https://briefingkatch.vercel.app/briefing/:path*"
+    },
+    {
+      "source": "/calendar30days/assets/:path*",
+      "destination": "https://calendar30days.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/calendar30days/img/:path*",
+      "destination": "https://calendar30days.vercel.app/img/:path*"
+    },
+    {
+      "source": "/calendar30days/favicon.ico",
+      "destination": "https://calendar30days.vercel.app/favicon.ico"
+    },
+    {
+      "source": "/calendar30days",
+      "destination": "https://calendar30days.vercel.app/calendar30days/"
+    },
+    {
+      "source": "/calendar30days/:path*",
+      "destination": "https://calendar30days.vercel.app/calendar30days/:path*"
+    },
+    {
+      "source": "/reports/assets/:path*",
+      "destination": "https://kaddreports.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/reports/img/:path*",
+      "destination": "https://kaddreports.vercel.app/img/:path*"
+    },
+    {
+      "source": "/reports/favicon.ico",
+      "destination": "https://kaddreports.vercel.app/favicon.ico"
+    },
+    {
+      "source": "/reports",
+      "destination": "https://kaddreports.vercel.app/reports/"
+    },
+    {
+      "source": "/reports/:path*",
+      "destination": "https://kaddreports.vercel.app/reports/:path*"
     }
   ]
 }
