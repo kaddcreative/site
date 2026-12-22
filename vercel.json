@@ -1,0 +1,64 @@
+{
+  "rewrites": [
+    {
+      "source": "/bio/img/:path*",
+      "destination": "https://karinakatchbio.vercel.app/img/:path*"
+    },
+    {
+      "source": "/bio",
+      "destination": "https://karinakatchbio.vercel.app/bio/"
+    },
+    {
+      "source": "/bio/:path*",
+      "destination": "https://karinakatchbio.vercel.app/bio/:path*"
+    },
+    {
+      "source": "/guiaviajarbarato/img/:path*",
+      "destination": "https://guiaviajarbarato.vercel.app/img/:path*"
+    },
+    {
+      "source": "/guiaviajarbarato",
+      "destination": "https://guiaviajarbarato.vercel.app/guiaviajarbarato/"
+    },
+    {
+      "source": "/guiaviajarbarato/:path*",
+      "destination": "https://guiaviajarbarato.vercel.app/guiaviajarbarato/:path*"
+    },
+    {
+      "source": "/vistoferiasetrabalho/img/:path*",
+      "destination": "https://guia-visto-ferias-e-trabalho.vercel.app/img/:path*"
+    },
+    {
+      "source": "/vistoferiasetrabalho",
+      "destination": "https://guia-visto-ferias-e-trabalho.vercel.app/vistoferiasetrabalho/"
+    },
+    {
+      "source": "/vistoferiasetrabalho/:path*",
+      "destination": "https://guia-visto-ferias-e-trabalho.vercel.app/vistoferiasetrabalho/:path*"
+    },
+    {
+      "source": "/checklistanuncio/img/:path*",
+      "destination": "https://checklistanuncio.vercel.app/img/:path*"
+    },
+    {
+      "source": "/checklistanuncio",
+      "destination": "https://checklistanuncio.vercel.app/checklistanuncio/"
+    },
+    {
+      "source": "/checklistanuncio/:path*",
+      "destination": "https://checklistanuncio.vercel.app/checklistanuncio/:path*"
+    },
+    {
+      "source": "/eukarina/img/:path*",
+      "destination": "https://eukarina.vercel.app/img/:path*"
+    },
+    {
+      "source": "/eukarina",
+      "destination": "https://eukarina.vercel.app/eukarina/"
+    },
+    {
+      "source": "/eukarina/:path*",
+      "destination": "https://eukarina.vercel.app/eukarina/:path*"
+    }
+  ]
+}
