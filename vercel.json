@@ -199,6 +199,26 @@
     {
       "source": "/reports/:path*",
       "destination": "https://kaddreports.vercel.app/reports/:path*"
+    },
+    {
+      "source": "/academy/assets/:path*",
+      "destination": "https://karinakatch-areademembros.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/academy/img/:path*",
+      "destination": "https://karinakatch-areademembros.vercel.app/img/:path*"
+    },
+    {
+      "source": "/academy/favicon.ico",
+      "destination": "https://karinakatch-areademembros.vercel.app/favicon.ico"
+    },
+    {
+      "source": "/academy",
+      "destination": "https://karinakatch-areademembros.vercel.app/academy/"
+    },
+    {
+      "source": "/academy/:path*",
+      "destination": "https://karinakatch-areademembros.vercel.app/academy/:path*"
     }
   ]
 }
